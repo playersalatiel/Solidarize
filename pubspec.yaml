@@ -1,0 +1,43 @@
+
+name: solidarize
+description: A new Flutter project.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+  firebase_analytics: ^12.6.0
+  google_maps_flutter: ^2.14.2
+  http: ^1.5.0
+  liquid_glass_easy: ^5.2.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icone.png"
+  adaptive_icon_background: "#F5F3EE"
+  adaptive_icon_foreground: "assets/icone.png"
+  adaptive_icon_foreground_inset: 25
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/imagens/

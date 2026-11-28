@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457724683869",
+    "project_id": "solidarize-4ccf3",
+    "storage_bucket": "solidarize-4ccf3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457724683869:android:add2b09530f65b234ccfb4",
+        "android_client_info": {
+          "package_name": "com.example.solidarize"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeYe-xujOJt2BFH5WzUOwl4lwnVLA3o-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
