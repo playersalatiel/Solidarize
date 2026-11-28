@@ -1,5 +1,13 @@
 # Solidarize
 
+  NOME DOS INTEGRANTES 
+- SALATIEL SANTIAGO DA SILVA - 20224113
+- JHONATA ZIROLDO SILVA- 20193998
+- MATEUS GISSI FARIZATO 20232233
+- ALISSON HENRIQUE FONSATTO DOS SANTOS - 20223221
+
+## tambem está no main.dart
+
 A new Flutter project created with FlutLab - https://flutlab.io
 
 ## Getting Started
